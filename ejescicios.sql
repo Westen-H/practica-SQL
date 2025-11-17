@@ -24,7 +24,7 @@
 -- Ejecicio 7:
     SELECT COUNT(*), state FROM customers WHERE company = 'USA' GROUP by state
 
--- Ejecicio 9:
+-- Ejecicio 8:
     select * 
     FROM invoice_items 
     WHERE invoiceid = 37;
@@ -37,6 +37,13 @@
     FROM invoices i
     JOIN customers c ON i.CustomerId = c.CustomerId
     WHERE i.InvoiceId = 37;
+
+-- Ejercicio 9
+    SELECT COUNT(*) AS TotalCanciones
+    FROM tracks
+    join albums ON tracks.AlbumId = albums.AlbumId
+    JOIN artists ON albums.AlbumId = artists.ArtistId
+    WHERE artists.Name = 'AC/DC'
 
 -- Ejecicio 10:
     select tracks.Name
