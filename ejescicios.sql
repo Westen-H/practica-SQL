@@ -46,11 +46,9 @@
     WHERE artists.Name = 'AC/DC'
 
 -- Ejecicio 10:
-    select tracks.Name
-    FROM tracks
-    JOIN albums on tracks.TrackId = albums.AlbumId
-    JOIN artists on albums.AlbumId = artists.ArtistId
-    WHERE artists.Name = 'AC/DC'
+    SELECT invoiceid, COUNT(*) As NumArticulos
+    FROM invoice_items
+    GROUP BY invoiceid
 
 -- Ejercicio 11:
     SELECT
